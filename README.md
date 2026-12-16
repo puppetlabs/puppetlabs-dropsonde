@@ -1,5 +1,7 @@
 # dropsonde
 
+> **This module is no longer supported.** Puppet no longer supports `puppetlabs-dropsonde`, and no further updates are planned. The latest release (0.2.0) supports only Puppet versions earlier than 8.
+
 This module installs and manages the [Dropsonde Puppet telemetry client](https://github.com/puppetlabs/dropsonde).
 See the documentation on [its repository page](https://github.com/puppetlabs/dropsonde) for information about the project.
 
